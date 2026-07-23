@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Calculadora 3D",
+    "id": "calculadora-3d",
+    "category": "Calculadora",
+    "status": "Activa",
+    "tag": "live",
+    "version": "v1.0",
+    "url": "./apps/calculadora-3d/",
+    "description": "Calcula coste de material, máquina, electricidad, margen y precio final para piezas impresas en 3D.",
+    "featured": true
+  },
+  {
+    "title": "Simulador hipoteca",
+    "id": "simulador-hipoteca",
+    "category": "Calculadora",
+    "status": "Activa",
+    "tag": "live",
+    "version": "v1.0",
+    "url": "./apps/mi-hipoteca/",
+    "description": "Realiza la simulación de tu hipoteca, con cuadro de amortización incluido.",
+    "featured": false
+  },
+  {
+    "title": "Comparador de coches",
+    "id": "comparador-coches",
+    "category": "Utilidades",
+    "status": "Idea",
+    "tag": "idea",
+    "version": "v0.1",
+    "url": "./apps/comparador-coches/",
+    "description": "Guarda modelos, precios, kilómetros, garantía y valoración final para comparar opciones.",
+    "featured": false
+  },
+  {
+    "title": "Editor visual",
+    "id": "editor-visual",
+    "category": "Creatividad",
+    "status": "Beta",
+    "tag": "beta",
+    "version": "v0.1",
+    "url": "./apps/editor-visual/",
+    "description": "Editor inmersivo para cargar una imagen y ajustar una escena visual con estilo CraftLab.",
+    "featured": false
+  },
+  {
+    "title": "Gastos de Comunidad",
+    "id": "comunidad-prop",
+    "category": "Utilidades",
+    "status": "Activa",
+    "tag": "live",
+    "version": "v1.0",
+    "url": "./apps/comunidad-prop/",
+    "description": "Gestiona el presupuesto de una comunidad de propietarios: categorías de gasto, cuotas, comparativas e informes.",
+    "featured": false
+  }
+]

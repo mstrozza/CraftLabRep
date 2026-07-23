@@ -1,0 +1,18 @@
+[
+  {
+    "text": "Calculadora 3D",
+    "status": "Completado"
+  },
+  {
+    "text": "Exportacion avanzada PDF",
+    "status": "En progreso"
+  },
+  {
+    "text": "Gestor de lotes",
+    "status": "Testing"
+  },
+  {
+    "text": "Simulador de materiales",
+    "status": "Idea"
+  }
+]

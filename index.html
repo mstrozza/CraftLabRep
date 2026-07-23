@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CraftLab · Hub de aplicaciones</title>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImNyYWZ0bGFiR3JhZGllbnQiIHgxPSIwIiB5MT0iMCIgeDI9IjY0IiB5Mj0iNjQiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTExODI3Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzYxNjNmNCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9InVybCgjY3JhZnRsYWJHcmFkaWVudCkiLz4KICA8dGV4dCB4PSIzMiIgeT0iMzciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgSGVsdmV0aWNhLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5DTDwvdGV4dD4KPC9zdmc+">
+  <link rel="shortcut icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImNyYWZ0bGFiR3JhZGllbnQiIHgxPSIwIiB5MT0iMCIgeDI9IjY0IiB5Mj0iNjQiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTExODI3Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzYxNjNmNCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9InVybCgjY3JhZnRsYWJHcmFkaWVudCkiLz4KICA8dGV4dCB4PSIzMiIgeT0iMzciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgSGVsdmV0aWNhLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5DTDwvdGV4dD4KPC9zdmc+">
+  <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+  <meta name="theme-color" content="#111827">
+
+  <link rel="stylesheet" href="./styles.css?v=20260505-json-source">
+</head>
+<body class="dark">
+  <div class="sci-fi-bg" aria-hidden="true">
+    <div class="starfield"></div>
+    <div class="starfield depth"></div>
+    <div class="breathing-glow"></div>
+    <div class="soft-vignette"></div>
+  </div>
+
+  <main class="page">
+    <div class="shell">
+      <header class="topbar">
+        <a href="#inicio" class="brand" aria-label="Inicio de CraftLab">
+          <span class="brand-mark">CL</span>
+          <span>CraftLab</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="#inicio">Inicio</a>
+          <a href="#apps">Apps</a>
+          <a href="#lab">Lab</a>
+          <a href="#roadmap">Roadmap</a>
+          <a href="#about">Sobre CraftLab</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="icon-btn" id="manageAppsBtn" aria-label="Gestionar aplicaciones">⚙</button>
+          
+          
+<div class="toggle-wrap">
+  <span class="icon-mini">☀</span>
+  <button id="themeToggle" class="switch" aria-label="Cambiar tema" aria-pressed="false" type="button"></button>
+  <span class="icon-mini">☾</span>
+</div>
+
+        </div>
+      </header>
+
+      <section class="hero" id="inicio" style="scroll-margin-top: 120px;">
+        <article class="card hero-main">
+          <div>
+            <div class="eyebrow">CraftLab · Laboratorio de aplicaciones útiles</div>
+            <h1>Herramientas propias, reunidas en un espacio limpio.</h1>
+            <p class="lead">Un hub personal para acceder a calculadoras, generadores, configuradores y prototipos creados para resolver problemas reales con una experiencia sencilla y cuidada.</p>
+            <div class="hero-actions">
+              <a class="btn primary hero-btn" href="#apps">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="2"></rect><rect x="14" y="3" width="7" height="7" rx="2"></rect><rect x="3" y="14" width="7" height="7" rx="2"></rect><rect x="14" y="14" width="7" height="7" rx="2"></rect></svg>
+                <span>Explorar apps</span>
+              </a>
+              <a class="btn secondary hero-btn" href="#roadmap">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 19V5"></path><path d="M4 19h16"></path><path d="M8 15l3-4 3 2 4-6"></path><path d="M17 7h1v1"></path></svg>
+                <span>Ver roadmap</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <aside class="card hero-preview" aria-label="Aplicaciones destacadas"></aside>
+      </section>
+
+      <section class="card panel" id="apps">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Aplicaciones</div>
+            <h2>Tu ecosistema de herramientas</h2>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <label class="search">
+            <svg class="search-svg-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="m16.5 16.5 4 4"></path>
+            </svg>
+            <input id="searchInput" type="search" placeholder="Buscar aplicación..." aria-label="Buscar aplicación" />
+          </label>
+          <div class="filters" id="filters" aria-label="Filtros de aplicaciones"></div>
+        </div>
+
+        <div class="apps-grid" id="appsGrid"></div>
+      </section>
+
+      <section class="split-section" id="lab">
+        <article class="card panel os-panel">
+          <div class="os-header">
+            <div>
+              <div class="eyebrow">CraftLab OS</div>
+              <h2>Sistema operativo creativo personal</h2>
+              <p class="lead" style="margin-bottom:0;max-width:680px;">Un núcleo central para visualizar el estado actual del ecosistema, módulos activos y evolución de herramientas dentro de CraftLab.</p>
+            </div>
+          </div>
+
+          <div class="os-grid" id="osGrid"></div>
+        </article>
+
+        <article class="card panel" id="roadmap">
+          <div class="roadmap-head">
+            <div>
+              <div class="eyebrow">Roadmap</div>
+              <h2>En evolución constante</h2>
+            </div>
+            <div class="roadmap-admin-actions">
+              <button class="admin-icon-btn roadmap-manage-btn" id="manageRoadmapBtn" type="button" aria-pressed="false">Gestionar roadmap</button>
+              <button class="admin-icon-btn admin-export-btn" id="exportRoadmapJsonBtn" type="button" title="Descargar roadmap.json actualizado" aria-label="Descargar roadmap.json actualizado" hidden disabled>Exportar</button>
+            </div>
+          </div>
+
+          <div class="roadmap-quick-add" id="roadmapQuickAdd" aria-hidden="true">
+            <input type="text" id="roadmapInput" placeholder="Nueva idea o anotación..." />
+            <select id="roadmapStatus">
+              <option>Idea</option>
+              <option>En progreso</option>
+              <option>Testing</option>
+              <option>Completado</option>
+            </select>
+            <button class="btn primary" id="saveRoadmapBtn" type="button">+ Añadir</button>
+          </div>
+
+          <div class="mini-list" id="roadmapList"></div>
+
+          <div class="os-chart roadmap-chart">
+            <div class="os-chart-head">
+              <strong>Roadmap Analytics</strong>
+            </div>
+            <div class="os-bars" id="osBars"></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="card panel" id="about" style="margin-top:24px;">
+        <div class="eyebrow">Sobre CraftLab</div>
+        <h2>Un espacio simple para crear, probar y usar</h2>
+        <p class="lead" style="margin-bottom:0;max-width:900px;">CraftLab reúne herramientas digitales, prototipos y pequeñas aplicaciones pensadas para ser útiles, accesibles y fáciles de mantener. La idea es crecer poco a poco, sin perder claridad.</p>
+      </section>
+
+      <footer>CraftLab · Hub estático con apps independientes por carpeta</footer>
+    </div>
+  </main>
+
+
+  <section class="app-popup-modal" id="appPopupModal" aria-modal="true" role="dialog" aria-labelledby="appPopupTitle">
+    <div class="app-popup-panel">
+      <div class="app-popup-head">
+        <div class="app-popup-title">
+          <strong id="appPopupTitle">Aplicación</strong>
+          <span id="appPopupUrl"></span>
+        </div>
+        <div class="app-popup-actions">
+          <button class="icon-btn" id="closeAppPopupBtn" aria-label="Cerrar aplicación">Cerrar</button>
+        </div>
+      </div>
+      <iframe class="app-popup-frame" id="appPopupFrame" title="Vista previa de aplicación" src="about:blank" sandbox="allow-scripts allow-forms allow-same-origin allow-downloads allow-popups"></iframe>
+    </div>
+  </section>
+
+  <section class="admin-modal" id="adminModal" aria-modal="true" role="dialog" aria-labelledby="adminTitle">
+    <div class="admin-panel">
+      <div class="admin-head">
+        <div>
+          <div class="eyebrow">Panel local</div>
+          <h2 id="adminTitle">Gestionar aplicaciones</h2>
+          <p>Los cambios se mantienen en esta sesión. Descarga el <strong>apps.json</strong> actualizado para publicarlos en tu hosting.</p>
+        </div>
+        <button class="icon-btn" id="closeAdminBtn" aria-label="Cerrar panel">Cerrar</button>
+      </div>
+
+      <div class="admin-grid">
+        <form class="admin-box" id="appForm" novalidate>
+          <input type="hidden" id="appEditIndex" value="" />
+          <div class="edit-box-head">
+            <div class="edit-box-title">
+              <strong>Edición</strong>
+              <span>Crea o modifica una tarjeta</span>
+            </div>
+            <div class="edit-subbar">
+              <label class="featured-toggle">
+                <input type="checkbox" id="appFeatured" />
+                <span class="featured-icon">📌</span>
+                <span class="featured-text">
+                  <strong>Destacada</strong>
+                  <span>Mostrar arriba</span>
+                </span>
+              </label>
+              <div class="admin-toolbar" aria-label="Acciones de edición">
+                <button class="admin-icon-btn" type="submit" title="Guardar app" aria-label="Guardar app">💾</button>
+                <button class="admin-icon-btn" type="button" id="newAppBtn" title="Añadir" aria-label="Añadir">Añadir</button>
+                <button class="admin-icon-btn danger" type="button" id="resetAppsBtn" title="Inicializar edición" aria-label="Inicializar edición">↺</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="appTitle">Nombre</label>
+              <input id="appTitle" placeholder="Tu app" />
+            </div>
+            <div class="field">
+              <label for="appSlug">Id</label>
+              <input id="appSlug" placeholder="tu-app" />
+            </div>
+            <div class="field">
+              <label for="appCategory">Categoría</label>
+              <input id="appCategory" placeholder="Utilidades" />
+            </div>
+            <div class="field">
+              <label for="appStatus">Estado</label>
+              <select id="appStatus">
+                <option>Activa</option>
+                <option>Beta</option>
+                <option>Experimental</option>
+                <option>En desarrollo</option>
+                <option>Idea</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="appVersion">Versión</label>
+              <input id="appVersion" placeholder="v1.0" />
+            </div>
+            <div class="field full">
+              <label for="appUrl">URL</label>
+              <input id="appUrl" placeholder="https://..." />
+            </div>
+            <div class="field full">
+              <label for="appDescription">Descripción</label>
+              <textarea id="appDescription" placeholder="Describe brevemente para qué sirve tu app"></textarea>
+            </div>
+          </div>
+          <div class="admin-notice" id="adminNotice">Completa los campos obligatorios antes de añadir la app.</div>
+        </form>
+
+        <div class="admin-box admin-list-box">
+          <div class="admin-list-head">
+            <h2>Listado</h2>
+            <button class="admin-icon-btn admin-export-btn" type="button" id="exportAppsJsonBtn" title="Descargar apps.json actualizado" aria-label="Descargar apps.json actualizado">Exportar</button>
+          </div>
+          <div class="apps-admin-list" id="appsAdminList"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="admin-login-modal" id="adminLoginModal" aria-modal="true" role="dialog" aria-labelledby="adminLoginTitle">
+    <form class="admin-login-panel" id="adminLoginForm">
+      <div class="admin-login-head">
+        <div>
+          <div class="eyebrow">Acceso privado</div>
+          <h2 id="adminLoginTitle">Iniciar sesión</h2>
+          <p>Introduce la contraseña para gestionar aplicaciones y Roadmap.</p>
+        </div>
+        <button class="icon-btn" id="closeAdminLoginBtn" type="button" aria-label="Cerrar login">Cerrar</button>
+      </div>
+      <div class="admin-login-body">
+        <div class="field">
+          <label for="adminPasswordInput">Contraseña</label>
+          <input id="adminPasswordInput" type="password" autocomplete="current-password" />
+        </div>
+        <div class="admin-notice" id="adminLoginNotice">Contraseña incorrecta.</div>
+        <div class="roadmap-edit-actions">
+          <button class="btn secondary" id="cancelAdminLoginBtn" type="button">Cancelar</button>
+          <button class="btn primary" type="submit">Entrar</button>
+        </div>
+      </div>
+    </form>
+  </section>
+
+
+  <section class="roadmap-edit-modal" id="roadmapEditModal" aria-modal="true" role="dialog" aria-labelledby="roadmapEditTitle">
+    <div class="roadmap-edit-panel">
+      <div class="roadmap-edit-head">
+        <div>
+          <div class="eyebrow">Roadmap</div>
+          <h2 id="roadmapEditTitle">Editar idea</h2>
+          <p>Modifica la descripción y el estado de la anotación seleccionada.</p>
+        </div>
+        <button class="icon-btn" id="closeRoadmapEditBtn" aria-label="Cerrar edición">Cerrar</button>
+      </div>
+      <div class="roadmap-edit-body">
+        <input type="hidden" id="roadmapEditIndex" value="" />
+        <div class="field full">
+          <label for="roadmapEditText">Descripción</label>
+          <textarea id="roadmapEditText" placeholder="Describe la idea o mejora"></textarea>
+        </div>
+        <div class="field full">
+          <label for="roadmapEditStatus">Estado</label>
+          <select id="roadmapEditStatus">
+            <option>Idea</option>
+            <option>En progreso</option>
+            <option>Testing</option>
+            <option>Completado</option>
+          </select>
+        </div>
+        <div class="roadmap-edit-actions">
+          <button class="btn secondary" id="cancelRoadmapEditBtn" type="button">Cancelar</button>
+          <button class="btn primary" id="saveRoadmapEditBtn" type="button">Guardar cambios</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <script src="./main.js?v=20260505-json-source" defer></script>
+
+</html>

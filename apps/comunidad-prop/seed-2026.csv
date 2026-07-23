@@ -1,0 +1,105 @@
+Ejercicio,Fecha,Concepto,Categoría,Cantidad,Tipo,Periodicidad-mes,Estado
+2026,02/01/2026,HONORARIOS ADMINISTRADOR,Administración,"502,15",Gasto,1,Pagado
+2026,02/01/2026,JARDINERO,Jardinería,"237,52",Gasto,1,Pagado
+2026,05/01/2026,PISCINA,Mantenimiento piscina,"833,54",Gasto,1,Pagado
+2026,05/01/2026,AGUA PORTAL,Agua,"396,18",Gasto,1,Pagado
+2026,05/01/2026,AGUA PORTAL,Agua,"110,4",Gasto,1,Pagado
+2026,05/01/2026,AGUA PORTAL,Agua,"247,95",Gasto,1,Pagado
+2026,05/01/2026,AGUA PORTAL,Agua,299,Gasto,1,Pagado
+2026,07/01/2026,REAPARACION ANTENA,Otros,"249,62",Gasto,1,Pagado
+2026,09/01/2026,MNTO PUERTAS Y CERRADURA,Mantenimiento puertas comunes / portal,"101,81",Gasto,1,Pagado
+2026,12/01/2026,MNTO ELECTRICO Y CCTV,Luz,"532,02",Gasto,1,Pagado
+2026,12/01/2026,MNTO. PUERTAS DE GARAJE,"Mantenimiento eléctrico, CCTV y puerta garaje","165,46",Gasto,1,Pagado
+2026,20/01/2026,LUZ ZONAS COMUNES,Luz,"95,02",Gasto,1,Pagado
+2026,20/01/2026,LUZ ZONAS COMUNES,Luz,"71,57",Gasto,1,Pagado
+2026,20/01/2026,LUZ ZONAS COMUNES,Luz,"16,93",Gasto,1,Pagado
+2026,20/01/2026,LUZ ZONAS COMUNES,Luz,"93,4",Gasto,1,Pagado
+2026,20/01/2026,LUZ ZONAS COMUNES,Luz,"54,09",Gasto,1,Pagado
+2026,20/01/2026,LUZ ZONAS COMUNES,Luz,"52,91",Gasto,1,Pagado
+2026,20/01/2026,LUZ ZONAS COMUNES,Luz,"50,23",Gasto,1,Pagado
+2026,20/01/2026,LUZ ZONAS COMUNES,Luz,"51,18",Gasto,1,Pagado
+2026,02/02/2026,HONORARIOS ADMINISTRADOR,Administración,"502,15",Gasto,1,Pagado
+2026,04/02/2026,LIMPIEZA ZONAS COMUNES,Limpieza,"583,09",Gasto,1,Pagado
+2026,05/02/2026,AGUA PORTAL,Agua,"110,82",Gasto,1,Pagado
+2026,05/02/2026,AGUA PORTAL,Agua,"397,54",Gasto,1,Pagado
+2026,05/02/2026,AGUA PORTAL,Agua,"300,02",Gasto,1,Pagado
+2026,10/02/2026,"SAL, CIERRAPUERTAS Y MANETA",Mantenimiento puertas comunes / portal,"239,88",Gasto,1,Pagado
+2026,10/02/2026,MNTO PUERTAS,Mantenimiento puertas comunes / portal,"79,86",Gasto,1,Pagado
+2026,18/02/2026,LUZ ZONAS COMUNES,Luz,"90,88",Gasto,1,Pagado
+2026,18/02/2026,LUZ ZONAS COMUNES,Luz,"16,54",Gasto,1,Pagado
+2026,18/02/2026,LUZ ZONAS COMUNES,Luz,"65,38",Gasto,1,Pagado
+2026,18/02/2026,LUZ ZONAS COMUNES,Luz,"91,05",Gasto,1,Pagado
+2026,18/02/2026,LUZ ZONAS COMUNES,Luz,"51,17",Gasto,1,Pagado
+2026,18/02/2026,LUZ ZONAS COMUNES,Luz,"49,99",Gasto,1,Pagado
+2026,18/02/2026,LUZ ZONAS COMUNES,Luz,"48,04",Gasto,1,Pagado
+2026,18/02/2026,LUZ ZONAS COMUNES,Luz,"47,64",Gasto,1,Pagado
+2026,20/02/2026,5 MANDOS,"Mantenimiento eléctrico, CCTV y puerta garaje","31,76",Gasto,1,Pagado
+2026,20/02/2026,SENSOR PORTAL 9B,Mantenimiento puertas comunes / portal,"10,89",Gasto,1,Pagado
+2026,26/02/2026,LIMPIEZA ZONAS COMUNES,Limpieza,"583,09",Gasto,1,Pagado
+2026,27/02/2026,REPARACION CABLEADO QUEMADO,Otros,"314,38",Gasto,1,Pagado
+2026,02/03/2026,JARDINERO,Jardinería,"285,92",Gasto,1,Pagado
+2026,05/03/2026,MNTO ASCENSOR,Mantenimiento ascensores,"1.036,87",Gasto,1,Pagado
+2026,05/03/2026,AGUA PORTAL,Agua,"300,97",Gasto,1,Pagado
+2026,05/03/2026,AGUA PORTAL,Agua,"398,78",Gasto,1,Pagado
+2026,10/03/2026,MNTO PUERTAS MANETA MUELLE,Mantenimiento puertas comunes / portal,"154,65",Gasto,1,Pagado
+2026,12/03/2026,MNTO ASCENSOR,Mantenimiento ascensores,"1.036,87",Gasto,1,Pagado
+2026,16/03/2026,LUZ ZONAS COMUNES,Luz,"87,99",Gasto,1,Pagado
+2026,16/03/2026,LUZ ZONAS COMUNES,Luz,"64,21",Gasto,1,Pagado
+2026,16/03/2026,LUZ ZONAS COMUNES,Luz,"15,17",Gasto,1,Pagado
+2026,16/03/2026,LUZ ZONAS COMUNES,Luz,"90,28",Gasto,1,Pagado
+2026,16/03/2026,LUZ ZONAS COMUNES,Luz,"53,26",Gasto,1,Pagado
+2026,16/03/2026,LUZ ZONAS COMUNES,Luz,"49,6",Gasto,1,Pagado
+2026,16/03/2026,LUZ ZONAS COMUNES,Luz,"48,04",Gasto,1,Pagado
+2026,16/03/2026,LUZ ZONAS COMUNES,Luz,"47,63",Gasto,1,Pagado
+2026,27/03/2026,LIMPIEZA ZONAS COMUNES,Limpieza,"583,09",Gasto,1,Pagado
+2026,31/03/2026,COMISIONES BANCARIAS,Administración,"79,83",Gasto,1,Pagado
+2026,01/04/2026,HONORARIOS ADMINISTRADOR,Administración,"516,67",Gasto,1,Pagado
+2026,01/04/2026,COMISIONES BANCARIAS,Administración,"48,4",Gasto,1,Pagado
+2026,01/04/2026,JARDINERO,Jardinería,"237,52",Gasto,1,Pagado
+2026,07/04/2026,MNTO ASCENSOR,Mantenimiento ascensores,"1.036,87",Gasto,1,Pagado
+2026,07/04/2026,REVISION CONTRAINCENDIOS,Mantenimiento puertas comunes / portal,"637,54",Gasto,1,Pagado
+2026,07/04/2026,MNTO. PUERTAS DE GARAJE,"Mantenimiento eléctrico, CCTV y puerta garaje","170,25",Gasto,1,Pagado
+2026,14/04/2026,HONORARIOS ADMINISTRADOR,Administración,"516,67",Gasto,1,Pagado
+2026,16/04/2026,SEGURO RESP CIVIL,Seguro multirriesgo / responsabilidad civil,"3.314,28",Gasto,1,Pagado
+2026,17/04/2026,LUZ ZONAS COMUNES,Luz,"64,85",Gasto,1,Pagado
+2026,17/04/2026,LUZ ZONAS COMUNES,Luz,"87,59",Gasto,1,Pagado
+2026,17/04/2026,LUZ ZONAS COMUNES,Luz,"15,7",Gasto,1,Pagado
+2026,17/04/2026,LUZ ZONAS COMUNES,Luz,"90,74",Gasto,1,Pagado
+2026,17/04/2026,LUZ ZONAS COMUNES,Luz,"53,44",Gasto,1,Pagado
+2026,17/04/2026,LUZ ZONAS COMUNES,Luz,"49,58",Gasto,1,Pagado
+2026,17/04/2026,LUZ ZONAS COMUNES,Luz,"48,07",Gasto,1,Pagado
+2026,17/04/2026,LUZ ZONAS COMUNES,Luz,"49,06",Gasto,1,Pagado
+2026,20/04/2026,MNTO ELECTRICO Y CCTV,Luz,"554,57",Gasto,1,Pagado
+2026,20/04/2026,HALOGENO 7B,Luz,"5,93",Gasto,1,Pagado
+2026,20/04/2026,LUCES ESCALERA 7A,Luz,"31,45",Gasto,1,Pagado
+2026,23/04/2026,AGUA PORTAL,Agua,432,Gasto,1,Pagado
+2026,29/04/2026,LIMPIEZA ZONAS COMUNES,Limpieza,"583,09",Gasto,1,Pagado
+2026,29/04/2026,LUZ ZONAS COMUNES,Luz,"15,06",Gasto,1,Pagado
+2026,29/04/2026,LUZ ZONAS COMUNES,Luz,"15,87",Gasto,1,Pagado
+2026,29/04/2026,LUZ ZONAS COMUNES,Luz,"17,16",Gasto,1,Pagado
+2026,29/04/2026,LUZ ZONAS COMUNES,Luz,"18,7",Gasto,1,Pagado
+2026,29/04/2026,LUZ ZONAS COMUNES,Luz,"21,86",Gasto,1,Pagado
+2026,29/04/2026,LUZ ZONAS COMUNES,Luz,"4,37",Gasto,1,Pagado
+2026,29/04/2026,LUZ ZONAS COMUNES,Luz,"30,75",Gasto,1,Pagado
+2026,29/04/2026,LUZ ZONAS COMUNES,Luz,"31,2",Gasto,1,Pagado
+2026,01/06/2026,VIVIENDAS - ADMINISTRACION,Administración,"5.600,00",Presupuesto,12,Pendiente
+2026,01/06/2026,VIVIENDAS - AGUA,Agua,"6.500,00",Presupuesto,12,Pendiente
+2026,01/06/2026,VIVIENDAS - COMISIONES BANCARIAS,Administración,500,Presupuesto,12,Pendiente
+2026,01/06/2026,VIVIENDAS - FONDO RESERVA,Administración,"5.600,00",Presupuesto,12,Pendiente
+2026,01/06/2026,VIVIENDAS - JARDINERO,Jardinería,"4.000,00",Presupuesto,12,Pendiente
+2026,01/06/2026,VIVIENDAS - LIMPIEZA,Limpieza,"8.000,00",Presupuesto,12,Pendiente
+2026,01/06/2026,VIVIENDAS - LUZ,Luz,"6.500,00",Presupuesto,12,Pendiente
+2026,01/06/2026,VIVIENDAS - MNT PUERTAS,Mantenimiento puertas comunes / portal,960,Presupuesto,12,Pendiente
+2026,01/06/2026,VIVIENDAS - MNTO ASCENSORES,Mantenimiento ascensores,"12.500,00",Presupuesto,12,Pendiente
+2026,01/06/2026,VIVIENDAS - MNTO BOMBAS,Agua,850,Presupuesto,12,Pendiente
+2026,01/06/2026,VIVIENDAS - MNTO ELECTRICO Y PUERTA GARAJE,Luz,"3.000,00",Presupuesto,12,Pendiente
+2026,01/06/2026,VIVIENDAS - MNTO PISCINA,Mantenimiento piscina,"3.500,00",Presupuesto,12,Pendiente
+2026,01/06/2026,VIVIENDAS - REPARACIONES,Mantenimiento puertas comunes / portal,"1.000,00",Presupuesto,12,Pendiente
+2026,01/06/2026,VIVIENDAS - SEGURO MULTIRRIESGO,Seguro multirriesgo / responsabilidad civil,"6.000,00",Presupuesto,12,Pendiente
+2026,01/06/2026,VIVIENDAS - SISTEMAS CONTRAINCENDIOS,Mantenimiento puertas comunes / portal,700,Presupuesto,12,Pendiente
+2026,01/06/2026,LOCALES - ADMINISTRACION,Administración,600,Presupuesto,12,Pendiente
+2026,01/06/2026,LOCALES - COMISIONES BANCARIAS,Administración,100,Presupuesto,12,Pendiente
+2026,01/06/2026,LOCALES - FONDO RESERVA,Administración,385,Presupuesto,12,Pendiente
+2026,01/06/2026,LOCALES - GRUPO PRESION,Agua,150,Presupuesto,12,Pendiente
+2026,01/06/2026,LOCALES - SEGURO MULTIRRIESGO,Seguro multirriesgo / responsabilidad civil,530,Presupuesto,12,Pendiente
+2026,01/06/2026,LOCALES - SISTEMAS CONTRAINCENDIOS,Mantenimiento puertas comunes / portal,95,Presupuesto,12,Pendiente
